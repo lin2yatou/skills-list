@@ -4,8 +4,10 @@
   "skill_id": "60a89dd5-cc85-4622-8340-519c3479dc66",
   "sort_order": 2,
   "tools": {
+    "antigravity": true,
     "claude_code": false,
     "cline": true,
+    "codebuddy": true,
     "codex": true,
     "cursor": true,
     "gemini_cli": true,
@@ -15,6 +17,7 @@
     "pi": true,
     "qoder": true,
     "qwen_code": true,
-    "trae_cn": true
+    "trae_cn": true,
+    "workbuddy": true
   }
 }
